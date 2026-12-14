@@ -1,7 +1,7 @@
 [
-  {"title": "Minecraft", "price": 29.99 },
-{ "title": "Portal 2", "price": 9.99 },
-{ "title": "Elden Ring", "price": 59.99 },
-{ "title": "Rocket League" ,"price": 0.00 },
-{ "title": "Overcooked 2", "price": "24.99" }
-]
+  {"sneakerID": 4 , "brand": "school" ,"model": "hip","price": 29.99 },
+{ "sneakerID": 45, "brand": "oops" ,"model": "flight", "price": 9.99 },
+{ "sneakerID": 50 , "brand": "ps" ,"model": "hop", "price": 59.99 },
+{ "sneakerID": 40 , "brand": "L" ,"model": "hippie","price": 0.00 },
+{ "sneakerID": 41 , "brand": "SL" ,"model": "loops", "price": "24.99" }
+  ]
