@@ -5,3 +5,5 @@
 { "sneakerID": 40 , "brand": "L" ,"model": "hippie","price": 0.00 },
 { "sneakerID": 41 , "brand": "SL" ,"model": "loops", "price": "24.99" }
   ]
+// brandId (a number), name (text) and headquarters. The
+//headquarters is an object inside the brand, with two keys: city and country.
