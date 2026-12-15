@@ -1,0 +1,34 @@
+[
+  {
+    "brandId": 2529,
+    "name": "mike",
+    "headquarters": {
+      "city": "tokyo",
+      "country": "japan"
+    }
+  },
+  {
+    "brandId": 2509,
+    "name": "mie",
+    "headquarters": {
+      "city": "addisababa",
+      "country": "ethiopia"
+    }
+  },
+  {
+    "brandId": 2029,
+    "name": "pumas",
+    "headquarters": {
+      "city": "rome",
+      "country": "greece"
+    }
+  },
+  {
+    "brandId": 2520,
+    "name": "nice",
+    "headquarters": {
+      "city": "Jordan's",
+      "country": "nepal"
+    }
+  }
+]
